@@ -23,7 +23,7 @@ Tools & Platforms
 - To automate manual administrative processes to reduce errors and improve operational efficiency.
 - To provide an intuitive interface for staff and customers, enhancing overall service and engagement.
 
-## Project Screenshots
+## Some Project Screenshots
 - <img width="1857" height="914" alt="Image" src="https://github.com/user-attachments/assets/fda37eba-e6be-41a3-bdb8-5dda3f40e843" />
 - <img width="1855" height="904" alt="Image" src="https://github.com/user-attachments/assets/cce2e7b7-188a-4c34-bc32-1903bb72c9f2" />
 - <img width="1850" height="912" alt="Image" src="https://github.com/user-attachments/assets/8cc056cd-0d3e-40ce-844f-2d3413e52e12" />
