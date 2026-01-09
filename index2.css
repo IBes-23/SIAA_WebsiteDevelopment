@@ -1,0 +1,407 @@
+/* Header */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+#quote{
+  padding-left: 75px;
+  position: absolute;
+  font-size: 25px;;
+}
+
+header {
+  height: 80px; /* Adjust this as needed */
+  display: flex;
+  align-items: center; /* Center logo vertically */
+  overflow: hidden;
+}
+
+/* Constrain logo size within the header */
+header logo {
+  max-height: 40%; /* Ensures the logo doesn’t exceed the header height */
+  width: auto; /* Keeps the original aspect ratio */
+}
+
+
+h1, h2, h3, p {
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #e792af;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 16px;
+  color: #fff;
+}
+
+hr{
+  border: none;
+  height: 2px; 
+  width: 70%;
+  background-color: #FAE8ED; 
+}
+
+body{
+  min-height: 100vh;
+  background: url('') no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.header{
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  padding: 20px 100px;
+  background: #eda1b7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+.navbar a{
+  border-radius: 10px;
+  padding-left: 5px;
+  padding-right: 5px;
+  transition: 0.5s;
+}
+
+.navbar a:hover{
+  background-color: #c8518d;
+  color: white;
+}
+.header nav a {
+  margin: 0 20px;
+}
+
+.headerSection{
+  margin-top: 14%;
+  margin-left: 42%;
+  margin-right: 3%;
+  margin-bottom: 12%;
+}
+
+/* end of Header */
+
+/* rooms presentation */
+#roompic {
+  width: 22%;
+  height: 70%;
+  position: absolute;
+  top: 120px; 
+  left: 220px;
+  margin-right: 0; 
+  border-radius: 5px;
+}
+
+#roomimages {
+  display: flex;
+  flex-wrap: nowrap; /* Ensure cards stay in one row */
+  overflow-x: auto;  /* Enable horizontal scrolling */
+  width: 100%;       /* Full width of the containing element */
+  padding: 20px 0;   /* Add some padding */
+  box-sizing: border-box;
+  margin-left: 17%;
+  margin-right: 50%;
+  margin-top: 5%;
+}
+
+.card-container {
+  flex: 0 0 auto; /* Prevent cards from shrinking or expanding */
+  margin-right: 20px; /* Space between the cards */
+}
+
+.card {
+  width: 325px; /* Same as before */
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-content h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.card-content .btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #333;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 16px;
+  color: #fff;
+}
+/* end of rooms presentation */
+
+
+/* reviews */
+#testimonials{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width:100%;
+}
+.testimonial-heading{
+    letter-spacing: 1px;
+    margin: 30px 0px;
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.testimonial-heading h1{
+    font-size: 2.2rem;
+    font-weight: 500;
+    background-color: #202020;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 3%;
+}
+.testimonial-heading span{
+    font-size: 1.3rem;
+    color: #252525;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.testimonial-box-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width:100%;
+}
+.testimonial-box{
+    width:500px;
+    box-shadow: 2px 2px 30px rgba(0,0,0,0.1);
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    cursor: pointer;
+}
+.profile-img{
+    width:50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 10px;
+}
+.profile-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.profile{
+    display: flex;
+    align-items: center;
+}
+.name-user{
+    display: flex;
+    flex-direction: column;
+}
+.name-user strong{
+    color: #3d3d3d;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+.name-user span{
+    color: #979797;
+    font-size: 0.8rem;
+}
+.reviews{
+    color: #f9d71c;
+}
+.box-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.client-comment p{
+    font-size: 0.9rem;
+    color: #4b4b4b;
+}
+.testimonial-box:hover{
+    transform: translateY(-10px);
+    transition: all ease 0.3s;
+}
+ 
+@media(max-width:1060px){
+    .testimonial-box{
+        width:45%;
+        padding: 10px;
+    }
+}
+@media(max-width:790px){
+    .testimonial-box{
+        width:100%;
+    }
+    .testimonial-heading h1{
+        font-size: 1.4rem;
+    }
+}
+@media(max-width:340px){
+    .box-top{
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+    }
+    .reviews{
+        margin-top: 10px;
+    }
+}
+::selection{
+    color: #ffffff;
+    background-color: #252525;
+}
+ 
+.morereviews{
+  margin-top: 8%;
+}
+/* end of reviews area */
+
+/*map*/
+
+#mapnavi{
+  margin-top: 5%;
+}
+
+#sectionmap1{
+  display: flex;
+  justify-content: space-between;
+  background-color:#b0dee4;
+  padding: 90px;
+}
+
+#addmapnavi{
+  font-size: 17px;
+  text-transform: none;
+  font-family: 'Manrope', sans-serif;
+  color: white; 
+  font-weight: 100;
+  border-bottom: .1rem white solid;
+  text-transform: none;
+}     
+
+#p_mapnavi{
+  font-size: 17px;
+  text-transform: none;
+  font-family: 'Manrope', sans-serif;
+  color: white;
+  font-weight: 100;
+  padding-top: 40px;
+}
+
+#p_mapnavi a{
+  color: white;
+}
+
+#iframesection{
+  padding-top: 0%;
+  padding-bottom: 0%;
+}
+/* end of map */
+
+/* Footer */
+.footer{
+  padding-top: 20px;
+  padding-bottom: 20px    ;
+  background: #ffd2d2;
+}
+
+.footer .name h2{
+  margin-left: 35%;
+  margin-bottom: 10px;
+  color: white;
+  font-size: 30px;
+  vertical-align: middle;
+}
+
+.footer .box-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 200px));
+  gap: 10%;
+  padding-left: 35%;
+  padding-right: 35%;
+}
+
+.footer .box-container .box h3{
+  font-size: 15px;
+  color: white;
+  padding: 10px;
+}
+
+.footer .box-container .box a{
+  font-size: 15px;
+  display: block;
+  color: white;
+  padding: 5px;
+  
+}
+
+.footer .box-container .box a i{
+  color: white;
+  padding-right: .5rem;
+}
+
+.footer .share{
+  padding-top: 10px;
+  text-align: center;
+}
+
+.footer .share a{
+  color: white;
+  font-size: 20px;
+  width: 5rem;
+  height: 5rem;
+  line-height: 5rem;
+  border-radius: 50%;
+  border: .1rem solid var(--primary);
+  margin: .3rem;
+}
+
+.footer .credit{
+  font-size: small;
+  text-align: center;
+  margin-top: 2.0rem;
+  padding-top: 2rem;
+  border-top: .1rem solid rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+
+/* End of Footer */

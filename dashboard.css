@@ -1,0 +1,121 @@
+*{
+    font-family: 'Poppins', sans-serif;
+}
+
+@font-face {
+    font-family: 'Eyesome';
+    src: url(Eyesome\ Script.otf);
+}
+
+
+body {
+    height: 100vh; /* Full viewport height */
+    margin: 0; /* Remove default margin */
+    font-family: 'Poppins', sans-serif; /* Ensure your font applies */
+    background-color: #f4f4f4; /* Optional background color */
+}
+
+#upload {
+    background-color: #fff; /* Optional background for the form */
+    padding: 20px; /* Add padding for better aesthetics */
+    border-radius: 10px; /* Optional rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional shadow for depth */
+    text-align: center; /* Center text inside the div */
+}
+
+.wrapper {
+    display: flex;
+    position: relative;
+    text-decoration: none;
+    height: 100%;
+}
+
+.wrapper .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background: #F18D9E;
+    padding: 30px 0;
+}
+
+.wrapper .sidebar h2 {
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.wrapper .sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.wrapper .sidebar ul li {
+    padding: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.wrapper .sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+.wrapper .sidebar ul li a i {
+    width: 25px;
+}
+
+.wrapper .sidebar ul li:hover {
+    font-size: 20px;
+    cursor: pointer;
+    background-color: rgba(138, 216, 216, 0.6);
+}
+
+.popup {
+    display: none; /* Hidden initially */
+    position: fixed;
+    width: 250px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border: 1px solid black;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+.popup button:hover{
+    background-color: #80c0c0;
+    color: white;
+}
+
+.popup button {
+    background-color: #008080;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.booking-count {
+    font-size: 12px;
+    background: #008080;
+    color: white;
+    padding: 3px 5px;
+    border-radius: 5px;
+    margin-top: 5px;
+    text-align: center;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}

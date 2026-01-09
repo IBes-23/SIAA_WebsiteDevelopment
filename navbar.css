@@ -1,0 +1,57 @@
+@font-face {
+  font-family: 'Eyesome';
+  src: url(Eyesome\ Script.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%;
+    background: #FED6D6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+  }
+  
+.header nav a {
+    margin: 0 20px;
+    color: black;
+    text-decoration: none;
+}
+  
+.headerSection{
+    margin-top: 14%;
+    margin-left: 42%;
+    margin-right: 3%;
+    margin-bottom: 12%;
+  }
+
+.header nav .btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    /*margin-top: 16px;*/
+    color: white;
+  }
+
+  #quote{
+    padding-left: 75px;
+    position: absolute;
+    font-size: 25px;;
+    color: #398D8D;
+    text-decoration: none;
+    font-family: 'Eyesome';
+    font-weight: bolder;
+  }

@@ -1,0 +1,153 @@
+:root {
+    --primary-color: #a0d7d6;
+    --text-color: #1d1d1d;
+    --bg-color: #f1f1fb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.sidebar {
+    width: 250px;
+    background: #a0d7d6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px;
+    margin: auto;
+}
+
+.calendar {
+    width: 70%;
+    background-color: #68b7b7;
+    padding: 40px;
+    margin-left: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.calendar .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+.calendar .header .month {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.calendar .weekdays {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.calendar .weekdays .weekday {
+    width: calc(100% / 7); /* Each weekday takes up 1/7th of the width */
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.calendar .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* Create 7 equal columns */
+    gap: 5px; /* Add space between the day boxes */
+    align-items: start; /* Align items to the top */
+}
+
+.calendar .days .day {
+    height: auto; /* Allow the height to adjust dynamically */
+    text-align: center;
+    padding: 10px; /* Provide more padding for text */
+    font-size: 10px; /* Adjust font size for better readability */
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 5px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column; /* Arrange elements vertically */
+    justify-content: flex-start; /* Align content to the top */
+    align-items: center; /* Center-align the content */
+    box-sizing: border-box;
+    min-height: 100px; /* Set a larger minimum height */
+}
+
+
+.calendar .days .day:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.calendar .days .day.checkin {
+    background-color: #81c0c0;
+    color: white;
+}
+
+.calendar .days .day.checkout {
+    background-color: #fed6d6;
+    color: white;
+}
+
+.calendar .days .day .booking-details {
+    font-size: 12px; /* Small font for booking details */
+    margin-top: 5px;
+    color: #444; /* Neutral color for text */
+    text-align: center;
+    line-height: 1.2; /* Improve readability for multiline text */
+    word-wrap: break-word; /* Allow long words to wrap */
+}
+
+
+.prev-month, .next-month {
+    color: #ccc;
+}
+
+/* Style for the buttons */
+.calendar .btn {
+    background-color: #226969;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    display: inline-block;
+}
+
+.calendar .btn:hover {
+    background-color: #0c4141;
+}
+
+/* Specific styles for left and right buttons */
+.calendar .btn.prev,
+.calendar .btn.next {
+    font-size: 18px;
+}
+
+/* Center the buttons if needed */
+.calendar .btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}

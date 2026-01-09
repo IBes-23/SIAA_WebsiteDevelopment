@@ -1,0 +1,51 @@
+.wrapper {
+    display: flex;
+    position: relative;
+    text-decoration: none;
+    height: 100%;
+}
+
+.wrapper .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background: #F18D9E;
+    padding: 30px 0;
+}
+
+.wrapper .sidebar h2 {
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.wrapper .sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.wrapper .sidebar ul li {
+    padding: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.wrapper .sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+.wrapper .sidebar ul li a i {
+    width: 25px;
+}
+
+.wrapper .sidebar ul li:hover {
+    font-size: 20px;
+    cursor: pointer;
+    background-color: rgba(138, 216, 216, 0.6);
+}

@@ -1,0 +1,133 @@
+*{
+    font-family: 'Poppins', sans-serif;
+}
+
+.fortable {
+    margin-top: 30px; 
+    margin-left: 205px; 
+    margin-right: auto; 
+}
+
+h2 { 
+    text-align: center; 
+    color: #333; 
+} 
+a { 
+    text-decoration: none; 
+    color: #4CAF50; 
+} 
+a:hover { 
+    text-decoration: underline; 
+} 
+table { 
+    width: 100%; 
+    margin: 20px auto;
+    border-collapse: collapse; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); 
+} 
+table th, table td { 
+    border: 1px solid #ccc; 
+    padding: 5px;
+    text-align: center;
+    vertical-align: middle;
+}
+table th { 
+    background-color: #f2f2f2; 
+} 
+table tr:nth-child(even) { 
+    background-color: #f9f9f9; 
+} 
+table tr:hover { 
+    background-color: #f1f1f1; 
+} 
+td a { 
+    padding: 5px 10px; 
+    border: 1px solid #a0d7d6; 
+    border-radius: 3px; 
+    color: #fff; 
+    background-color: #a0d7d6; 
+} 
+td a:hover { 
+    background-color: #a0d7d6; 
+} 
+.error-banner { 
+    background-color: #f8d7da; 
+    color: #721c24; 
+    padding: 10px; 
+    margin: 20px auto; 
+    border: 1px solid #f5c6cb; 
+    border-radius: 5px; 
+    width: 80%; 
+    text-align: center; 
+}
+
+.form-add-room {
+    width: 50%;
+    margin-left: 465px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-add-room h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-add-room label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+    color: #555;
+    font-weight: 500;
+}
+
+.form-add-room input[type="text"],
+.form-add-room input[type="number"],
+.form-add-room textarea {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-add-room input[type="text"]:focus,
+.form-add-room input[type="number"]:focus,
+.form-add-room textarea:focus {
+    border-color: #a0d7d6 ;
+    outline: none;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+.form-add-room button {
+    width: 50%;
+    padding: 10px;
+    background-color: #a0d7d6 ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.fortable button {
+    width: 100%;
+    padding: 10px;
+    background-color: #a0d7d6 ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-add-room button:hover {
+    background-color: #45a049;
+}
